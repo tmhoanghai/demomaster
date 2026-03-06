@@ -1,0 +1,5 @@
+{
+  "name": "demoMaster",
+  "description": "A modern AI assistant powered by Gemini with automatic API key rotation.",
+  "requestFramePermissions": []
+}
